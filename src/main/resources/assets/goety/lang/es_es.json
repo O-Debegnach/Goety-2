@@ -15,5 +15,10 @@
   "subtitle.goety.maverick_ambient": "Murmuros de los Disidentes",
   "subtitle.goety.maverick_hurt": "Disidente dañado",
   "subtitle.goety.maverick_celebrate": "Celebración del disidente",
-  "subtitle.goety.maverick_death": "Disidente muere"
+  "subtitle.goety.maverick_death": "Disidente muere",
+  "info.goety.lichdom.fail.not_night": "¡Debe ser de noche para beber la poción!",
+  "info.goety.lichdom.fail.not_full_moon": "¡Debe haber luna llena para beber la poción! (Faltan %s días para la próxima luna llena)",
+  "info.goety.lichdom.fail.not_full_moon.one": "¡Debe haber luna llena para beber la poción! (Falta 1 día para la próxima luna llena)",
+  "info.goety.lichdom.fail.no_arca": "¡Debes tener un Arca vinculada para beber la poción!",
+  "info.goety.lichdom.fail.no_se": "¡Tu Arca debe estar activa para beber la poción!"
 }
