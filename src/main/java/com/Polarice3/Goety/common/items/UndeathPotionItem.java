@@ -70,7 +70,12 @@ public class UndeathPotionItem extends Item {
                                 player.displayClientMessage(Component.translatable("info.goety.lichdom.fail.not_night"), false);
                             }
                             if (!isFullMoon) {
-                                player.displayClientMessage(Component.translatable("info.goety.lichdom.fail.not_full_moon"), false);
+                                int daysUntilFullMoon = 8 - serverWorld.getMoonPhase();
+                                if (daysUntilFullMoon == 1) {
+                                    player.displayClientMessage(Component.translatable("info.goety.lichdom.fail.not_full_moon.one"), false);
+                                } else {
+                                    player.displayClientMessage(Component.translatable("info.goety.lichdom.fail.not_full_moon", daysUntilFullMoon), false);
+                                }
                             }
                             if (!hasArca) {
                                 player.displayClientMessage(Component.translatable("info.goety.lichdom.fail.no_arca"), false);
